@@ -31,7 +31,7 @@ from search import search
 app = Flask(__name__, static_folder="static", static_url_path="")
 
 # Overwritten by CLI args in __main__
-CHROMA_PATH = "./chroma_db"
+CHROMA_PATH = "./../chroma_db"
 VIDEO_DIR = "./media"
 
 

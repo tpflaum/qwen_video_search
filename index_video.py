@@ -94,7 +94,7 @@ def index_video(
     collection_name: str,
     fps: float = 1.0,
     use_scene_detect: bool = False,
-    chroma_path: str = "./chroma_db",
+    chroma_path: str = "./../chroma_db",
     batch_size: int = 8,
 ) -> None:
     video_path = str(Path(video_path).resolve())

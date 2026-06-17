@@ -33,7 +33,7 @@ def list_collections(chroma_path: str) -> None:
 def run_repl(
     collection_name: str,
     top_k: int = 5,
-    chroma_path: str = "./chroma_db",
+    chroma_path: str = "./../chroma_db",
 ) -> None:
     print("Loading model …")
     get_embedder()  # warm up so first query is fast

@@ -19,7 +19,7 @@ def search(
     query: str,
     collection_name: str,
     top_k: int = 10,
-    chroma_path: str = "./chroma_db",
+    chroma_path: str = "./../chroma_db",
 ) -> list[dict]:
     client = chromadb.PersistentClient(path=chroma_path)
     collection = client.get_collection(name=collection_name)
